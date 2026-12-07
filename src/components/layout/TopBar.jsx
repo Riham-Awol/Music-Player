@@ -60,7 +60,7 @@ export default function TopBar({ scrolled }) {
       <div className="ml-auto flex items-center gap-2">
         {status === "unauthenticated" && (
           <>
-            <Link href="/signup" className="hidden px-3 py-2 text-sm font-semibold text-muted hover:text-white sm:inline">
+            <Link href="/signup" className="hidden px-3 py-2 text-sm font-semibold text-white/80 drop-shadow hover:text-white sm:inline">
               Sign up
             </Link>
             <Link href="/login" className="rounded-full bg-white px-5 py-2 text-sm font-bold text-black transition hover:scale-105">

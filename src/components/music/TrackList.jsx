@@ -112,7 +112,7 @@ function TrackRow({ track: t, number, tracks, active, playing, showArt, showAlbu
 
       <div role="cell" className="flex min-w-0 items-center gap-3">
         {showArt && (
-          <button type="button" onClick={play} className="relative shrink-0 md:pointer-events-none" aria-label={`Play ${t.title}`} tabIndex={-1}>
+          <button type="button" onClick={play} className="relative shrink-0 md:pointer-events-none" aria-hidden="true" tabIndex={-1}>
             <Artwork src={t.album?.coverSmall || t.album?.cover} alt={t.album?.title || t.title} kind="track" className="h-10 w-10" rounded="rounded" />
             {active && (
               <span className="absolute inset-0 flex items-center justify-center rounded bg-black/50 md:hidden">

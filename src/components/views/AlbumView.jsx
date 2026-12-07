@@ -37,12 +37,7 @@ export default function AlbumView({ album, moreByArtist }) {
         )}
         <Dot />
         <span>{plural(tracks.length || album.trackCount || 0, "song")}</span>
-        {album.duration ? (
-          <>
-            <span>,</span>
-            <span className="text-white/60">{formatTotalDuration(album.duration)}</span>
-          </>
-        ) : null}
+        {album.duration ? <span className="-ml-1.5 text-white/60">, {formatTotalDuration(album.duration)}</span> : null}
       </CollectionHeader>
 
       <CollectionActions tracks={tracks} context={context} favoriteType="album" favoriteItem={album} />
