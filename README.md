@@ -260,3 +260,11 @@ status: 400 for validation, 401 when not signed in, 404, 409, 429 or 503 when a 
 - The iTunes API has no artist images. iTunes artists borrow a picture and related artists from Deezer when the name matches exactly.
 - Playlists are private to their owner; there is no public sharing yet.
 - Sign-in is email and password only. You can add OAuth providers in `src/auth.js`.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
