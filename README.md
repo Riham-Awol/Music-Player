@@ -1,5 +1,14 @@
-# Melody — personal music discovery & preview streaming
+<div align="center">
 
+# Melody
+
+**Spotify-style music discovery app with legal 30-second previews, playlists, synced lyrics and recommendations.**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+
+</div>
+
+---
 Melody is a music discovery app with a dark, Spotify-style interface. You can search
 Deezer and iTunes, play the legal 30-second previews those services publish, build
 playlists, save favorites, read synced lyrics and get rule-based recommendations.
